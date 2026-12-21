@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Devi Yuliana</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Devi<span>.Yuliana</span></a>
+            <nav class="nav-links">
+                <a href="#tentang">Tentang</a>
+                <a href="#keahlian">Keahlian</a>
+                <a href="#proyek">Proyek</a>
+                <a href="#kontak">Contact</a>
+            </nav>
+            <button id="theme-toggle" class="theme-btn" type="button" aria-label="Ganti Tema">🌙</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <span class="badge">👋 Halo, selamat datang!</span>
+                    <h1><span>Devi Yuliana</span>,<br>Junior Software Engineer.</h1>
+                    <p>Pelajar Rekayasa Perangkat Lunak (RPL) di SMKN 1 Bukateja yang berfokus pada pengembangan aplikasi web, Docker, Linux, dan alur kerja Git/CI/CD.</p>
+                    <div class="hero-buttons">
+                        <a href="#proyek" class="btn btn-primary">Lihat Proyek</a>
+                        <a href="#kontak" class="btn btn-outline">Hubungi Saya</a>
+                    </div>
+                </div>
+                <div class="hero-media">
+                    <img src="img/depi.jpeg" alt="Foto profil Devi Yuliana" class="hero-avatar">
+                </div>
+            </div>
+        </section>
+
+        <section id="tentang" class="section">
+            <div class="container">
+                <h2 class="section-title">Tentang Saya</h2>
+                <div class="about-card">
+                    <p>Saya adalah pelajar <strong>SMKN 1 Bukateja</strong> yang sedang menjalani PKL di bidang Software Engineering. Saya terbiasa membangun antarmuka web, aplikasi CRUD berbasis database, serta mengelola kode di Ubuntu Linux menggunakan Git dan GitHub.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="keahlian" class="section bg-alt">
+            <div class="container">
+                <h2 class="section-title">Keahlian & Teknologi</h2>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <h3>Web & CRUD App</h3>
+                        <p>HTML5, CSS3, PHP/Web dasar, manajemen data, dan fitur komentar.</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>DevOps & Container</h3>
+                        <p>Docker, Docker Compose, GitHub Actions CI/CD, dan Gitleaks.</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Linux & Git</h3>
+                        <p>Ubuntu Linux, Bash Scripting, branching, PR review, dan ruleset.</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>UI & Aset Visual</h3>
+                        <p>Figma, Canva, dan penyusunan katalog atau landing page responsif.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="proyek" class="section">
+            <div class="container">
+                <h2 class="section-title">Proyek Pilihan</h2>
+                <div class="projects-grid">
+
+                    <article class="project-card">
+                        <img src="img/hewan.jpeg" alt="Tangkapan layar aplikasi Data Hewan dan Komentar Pengunjung" class="project-thumb preview-trigger" data-img="img/hewan.jpeg" data-title="Aplikasi Data Hewan" data-tag="CRUD • Database • Komentar" data-desc="Sistem pendataan hewan peliharaan dengan fitur tambah, edit, hapus data (nama, jenis, ras, umur, pemilik) serta kolom komentar pengunjung.">
+                        <div class="project-tag">CRUD • Database • Komentar</div>
+                        <h3>Aplikasi Data Hewan</h3>
+                        <p>Sistem pendataan hewan peliharaan dengan fitur tambah, edit, hapus data (nama, jenis, ras, umur, pemilik) serta kolom komentar pengunjung.</p>
+                        <div class="project-links">
+                            <button type="button" class="preview-btn" data-img="img/hewan.jpeg" data-title="Aplikasi Data Hewan" data-tag="CRUD • Database • Komentar" data-desc="Sistem pendataan hewan peliharaan dengan fitur tambah, edit, hapus data (nama, jenis, ras, umur, pemilik) serta kolom komentar pengunjung.">Lihat Preview →</button>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <img src="img/makeup.jpeg" alt="Tangkapan layar katalog Pilihan Kursus dan Galery Makeup" class="project-thumb preview-trigger" data-img="img/makeup.jpeg" data-title="Landing Page Kursus Makeup" data-tag="HTML • CSS • Katalog" data-desc="Halaman katalog paket kelas kecantikan (Natural Makeup, Profesional Makeup, Beauty Class) lengkap dengan bagian galeri hasil riasan.">
+                        <div class="project-tag">HTML • CSS • Katalog</div>
+                        <h3>Landing Page Kursus Makeup</h3>
+                        <p>Halaman katalog paket kelas kecantikan (Natural Makeup, Profesional Makeup, Beauty Class) lengkap dengan bagian galeri hasil riasan.</p>
+                        <div class="project-links">
+                            <button type="button" class="preview-btn" data-img="img/makeup.jpeg" data-title="Landing Page Kursus Makeup" data-tag="HTML • CSS • Katalog" data-desc="Halaman katalog paket kelas kecantikan (Natural Makeup, Profesional Makeup, Beauty Class) lengkap dengan bagian galeri hasil riasan.">Lihat Preview →</button>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <img src="img/bioskop.jpeg" alt="Tangkapan layar aplikasi Daftar Film dan Pemesanan Tiket" class="project-thumb preview-trigger" data-img="img/bioskop.jpeg" data-title="Sistem Daftar Film & Tiket" data-tag="Web App • Booking • UI Gelap" data-desc="Antarmuka manajemen jadwal tayang film dengan harga tiket, tombol pesan/edit/hapus, riwayat pesanan, dan navigasi tema gelap.">
+                        <div class="project-tag">Web App • Booking • UI Gelap</div>
+                        <h3>Sistem Daftar Film & Tiket</h3>
+                        <p>Antarmuka manajemen jadwal tayang film dengan harga tiket, tombol pesan/edit/hapus, riwayat pesanan, dan navigasi tema gelap.</p>
+                        <div class="project-links">
+                            <button type="button" class="preview-btn" data-img="img/bioskop.jpeg" data-title="Sistem Daftar Film & Tiket" data-tag="Web App • Booking • UI Gelap" data-desc="Antarmuka manajemen jadwal tayang film dengan harga tiket, tombol pesan/edit/hapus, riwayat pesanan, dan navigasi tema gelap.">Lihat Preview →</button>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="kontak" class="section bg-alt">
+            <div class="container contact-container">
+                <h2 class="section-title">Contact</h2>
+                <p>Tertarik berdiskusi soal proyek web, PKL, atau kolaborasi? Silakan hubungi saya lewat email atau GitHub.</p>
+                <div class="contact-links">
+                    <a href="mailto:sajadeviidevi@gmail.com" class="btn btn-primary">Email Saya</a>
+                    <a href="https://github.com/yujianaa" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Devi Yuliana. Dibuat dengan HTML & CSS.</p>
+        </div>
+    </footer>
+
+    <!-- Pop-up Preview Proyek -->
+    <div id="project-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+        <div class="modal-backdrop" id="modal-backdrop"></div>
+        <div class="modal-dialog">
+            <button type="button" class="modal-close" id="modal-close" aria-label="Tutup preview">&times;</button>
+            <img id="modal-img" src="" alt="" class="modal-img">
+            <div class="modal-body">
+                <div id="modal-tag" class="project-tag"></div>
+                <h3 id="modal-title"></h3>
+                <p id="modal-desc"></p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const toggleBtn = document.getElementById('theme-toggle');
+        const htmlEl = document.documentElement;
+
+        toggleBtn.addEventListener('click', () => {
+            const currentTheme = htmlEl.getAttribute('data-theme');
+            const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+            htmlEl.setAttribute('data-theme', newTheme);
+            toggleBtn.textContent = newTheme === 'light' ? '🌙' : '☀️';
+        });
+
+        const modal = document.getElementById('project-modal');
+        const modalImg = document.getElementById('modal-img');
+        const modalTag = document.getElementById('modal-tag');
+        const modalTitle = document.getElementById('modal-title');
+        const modalDesc = document.getElementById('modal-desc');
+        const modalClose = document.getElementById('modal-close');
+        const modalBackdrop = document.getElementById('modal-backdrop');
+
+        function openModal(el) {
+            modalImg.src = el.dataset.img;
+            modalImg.alt = el.dataset.title;
+            modalTag.textContent = el.dataset.tag;
+            modalTitle.textContent = el.dataset.title;
+            modalDesc.textContent = el.dataset.desc;
+            modal.hidden = false;
+            document.documentElement.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            modal.hidden = true;
+            modalImg.src = '';
+            document.documentElement.style.overflow = '';
+        }
+
+        document.querySelectorAll('.preview-trigger, .preview-btn').forEach((el) => {
+            el.addEventListener('click', () => openModal(el));
+        });
+
+        modalClose.addEventListener('click', closeModal);
+        modalBackdrop.addEventListener('click', closeModal);
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && !modal.hidden) {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>
